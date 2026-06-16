@@ -1,0 +1,31 @@
+{
+    "data": {
+        "email": {
+            "email": "",
+            "result": "",
+            "status": "disposable",
+            "score": 2,
+            "smtp_provider": null,
+            "mx": {
+                "records": null
+            },
+            "mx_check": false,
+            "smtp_server": false,
+            "smtp_check": false,
+            "accept_all": false,
+            "greylisted": false,
+            "block": false,
+            "gibberish": false,
+            "disposable": true,
+            "webmail": false,
+            "regex": false,
+            "whois": {
+                "registrar_name": null,
+                "referral_url": null,
+                "created_date": null
+            }
+        },
+        "sources": [],
+        "phone_data": null
+    }
+}

@@ -1,0 +1,24 @@
+[
+  {
+    "email": "test@guerrillamail.com",
+    "domain": "guerrillamail.com",
+    "disposable": true,
+    "matched_blocklist": true,
+    "api_disposable_flag": true,
+    "result": "",
+    "score": 2,
+    "status": "disposable",
+    "smtp_provider": null
+  },
+  {
+    "email": "b.mohamed@tomba.io",
+    "domain": "tomba.io",
+    "disposable": false,
+    "matched_blocklist": false,
+    "api_disposable_flag": false,
+    "result": "deliverable",
+    "score": 99,
+    "status": "valid",
+    "smtp_provider": "Google Workspace"
+  }
+]

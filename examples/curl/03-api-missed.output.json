@@ -1,0 +1,31 @@
+{
+    "data": {
+        "email": {
+            "email": "test@mailinator.com",
+            "result": "deliverable",
+            "status": "valid",
+            "score": 99,
+            "smtp_provider": null,
+            "mx": {
+                "records": null
+            },
+            "mx_check": true,
+            "smtp_server": true,
+            "smtp_check": true,
+            "accept_all": false,
+            "greylisted": false,
+            "block": false,
+            "gibberish": false,
+            "disposable": false,
+            "webmail": true,
+            "regex": true,
+            "whois": {
+                "registrar_name": null,
+                "referral_url": null,
+                "created_date": null
+            }
+        },
+        "sources": [],
+        "phone_data": null
+    }
+}
